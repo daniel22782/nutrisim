@@ -1,0 +1,8 @@
+runs/*/diaries/
+runs/pilot/
+data/kitchen/
+data/*.tmp
+data/recipes-pilot-backup.json
+logs/
+__pycache__/
+SHOW_HN_DRAFT.md

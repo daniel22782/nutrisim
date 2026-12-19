@@ -1,0 +1,601 @@
+{
+ "name": "month",
+ "days": 30,
+ "people": 100,
+ "seed": 2027,
+ "recipes": 681,
+ "styles": {
+  "mediterranean": {
+   "label": "Mediterranean",
+   "people": 10,
+   "satiety_factor": 0.909,
+   "pool_protein_pct": 27.0,
+   "pool_fiber_per_1000kcal": 21.1,
+   "weight_change_kg_mean": -0.56,
+   "weight_change_kg_range": [
+    -2.02,
+    0.38
+   ],
+   "daily_mean": {
+    "calories": 1960.9,
+    "protein": 129.1,
+    "fat": 87.5,
+    "carbs": 174.1,
+    "fiber": 40.1,
+    "sugar": 26.1,
+    "saturated_fat": 22.9,
+    "cholesterol": 481.1,
+    "sodium": 5349.6,
+    "potassium": 4887.5,
+    "calcium": 1086.8,
+    "iron": 26.8,
+    "magnesium": 508.9,
+    "zinc": 16.8,
+    "vitamin_a": 1022.8,
+    "vitamin_c": 161.7,
+    "vitamin_d": 3.7,
+    "vitamin_b12": 5.1,
+    "folate": 849.9,
+    "omega3": 0.3
+   },
+   "macro_pct": {
+    "protein": 26.3,
+    "carbs": 35.5,
+    "fat": 40.2,
+    "saturated_fat": 10.5
+   },
+   "rda_coverage_pct": {
+    "fiber": 123,
+    "potassium": 158,
+    "calcium": 107,
+    "iron": 287,
+    "magnesium": 134,
+    "zinc": 172,
+    "vitamin_a": 124,
+    "vitamin_c": 191,
+    "vitamin_d": 25,
+    "vitamin_b12": 214,
+    "folate": 212,
+    "protein": 210
+   },
+   "share_of_days": {
+    "sodium_over_2300": 100,
+    "satfat_over_10pct": 54,
+    "fiber_met": 74
+   }
+  },
+  "american": {
+   "label": "Everyday American",
+   "people": 10,
+   "satiety_factor": 0.978,
+   "pool_protein_pct": 23.4,
+   "pool_fiber_per_1000kcal": 8.3,
+   "weight_change_kg_mean": -0.12,
+   "weight_change_kg_range": [
+    -0.58,
+    1.03
+   ],
+   "daily_mean": {
+    "calories": 2070.5,
+    "protein": 117.6,
+    "fat": 110.6,
+    "carbs": 152.9,
+    "fiber": 17.8,
+    "sugar": 27.3,
+    "saturated_fat": 42.8,
+    "cholesterol": 584.7,
+    "sodium": 4953.5,
+    "potassium": 2932.5,
+    "calcium": 734.7,
+    "iron": 16.6,
+    "magnesium": 276.2,
+    "zinc": 16.0,
+    "vitamin_a": 760.1,
+    "vitamin_c": 74.0,
+    "vitamin_d": 3.1,
+    "vitamin_b12": 6.3,
+    "folate": 561.2,
+    "omega3": 0.2
+   },
+   "macro_pct": {
+    "protein": 22.7,
+    "carbs": 29.5,
+    "fat": 48.1,
+    "saturated_fat": 18.6
+   },
+   "rda_coverage_pct": {
+    "fiber": 62,
+    "potassium": 103,
+    "calcium": 73,
+    "iron": 134,
+    "magnesium": 79,
+    "zinc": 180,
+    "vitamin_a": 100,
+    "vitamin_c": 92,
+    "vitamin_d": 21,
+    "vitamin_b12": 265,
+    "folate": 140,
+    "protein": 190
+   },
+   "share_of_days": {
+    "sodium_over_2300": 100,
+    "satfat_over_10pct": 100,
+    "fiber_met": 6
+   }
+  },
+  "keto": {
+   "label": "Keto",
+   "people": 10,
+   "satiety_factor": 0.962,
+   "pool_protein_pct": 27.8,
+   "pool_fiber_per_1000kcal": 6.9,
+   "weight_change_kg_mean": -0.11,
+   "weight_change_kg_range": [
+    -0.71,
+    1.08
+   ],
+   "daily_mean": {
+    "calories": 2154.3,
+    "protein": 147.2,
+    "fat": 156.4,
+    "carbs": 44.0,
+    "fiber": 15.0,
+    "sugar": 14.1,
+    "saturated_fat": 61.1,
+    "cholesterol": 1006.7,
+    "sodium": 4635.5,
+    "potassium": 3826.7,
+    "calcium": 678.3,
+    "iron": 15.9,
+    "magnesium": 334.0,
+    "zinc": 18.1,
+    "vitamin_a": 1260.1,
+    "vitamin_c": 200.5,
+    "vitamin_d": 4.0,
+    "vitamin_b12": 7.4,
+    "folate": 441.2,
+    "omega3": 0.3
+   },
+   "macro_pct": {
+    "protein": 27.3,
+    "carbs": 8.2,
+    "fat": 65.3,
+    "saturated_fat": 25.5
+   },
+   "rda_coverage_pct": {
+    "fiber": 47,
+    "potassium": 125,
+    "calcium": 66,
+    "iron": 180,
+    "magnesium": 88,
+    "zinc": 187,
+    "vitamin_a": 154,
+    "vitamin_c": 238,
+    "vitamin_d": 27,
+    "vitamin_b12": 310,
+    "folate": 110,
+    "protein": 239
+   },
+   "share_of_days": {
+    "sodium_over_2300": 100,
+    "satfat_over_10pct": 100,
+    "fiber_met": 0
+   }
+  },
+  "vegan": {
+   "label": "Vegan",
+   "people": 10,
+   "satiety_factor": 0.952,
+   "pool_protein_pct": 16.4,
+   "pool_fiber_per_1000kcal": 23.6,
+   "weight_change_kg_mean": 0.13,
+   "weight_change_kg_range": [
+    -0.06,
+    0.56
+   ],
+   "daily_mean": {
+    "calories": 2016.3,
+    "protein": 84.5,
+    "fat": 101.2,
+    "carbs": 214.4,
+    "fiber": 48.1,
+    "sugar": 33.3,
+    "saturated_fat": 31.0,
+    "cholesterol": 0.0,
+    "sodium": 4197.0,
+    "potassium": 3619.7,
+    "calcium": 1545.6,
+    "iron": 26.1,
+    "magnesium": 470.6,
+    "zinc": 10.0,
+    "vitamin_a": 1403.8,
+    "vitamin_c": 170.6,
+    "vitamin_d": 0.1,
+    "vitamin_b12": 0.1,
+    "folate": 622.1,
+    "omega3": 0.0
+   },
+   "macro_pct": {
+    "protein": 16.8,
+    "carbs": 42.5,
+    "fat": 45.2,
+    "saturated_fat": 13.8
+   },
+   "rda_coverage_pct": {
+    "fiber": 167,
+    "potassium": 126,
+    "calcium": 150,
+    "iron": 245,
+    "magnesium": 134,
+    "zinc": 112,
+    "vitamin_a": 182,
+    "vitamin_c": 212,
+    "vitamin_d": 1,
+    "vitamin_b12": 2,
+    "folate": 156,
+    "protein": 148
+   },
+   "share_of_days": {
+    "sodium_over_2300": 97,
+    "satfat_over_10pct": 57,
+    "fiber_met": 97
+   }
+  },
+  "vegetarian": {
+   "label": "Vegetarian",
+   "people": 10,
+   "satiety_factor": 0.985,
+   "pool_protein_pct": 15.8,
+   "pool_fiber_per_1000kcal": 16.0,
+   "weight_change_kg_mean": 0.07,
+   "weight_change_kg_range": [
+    -0.4,
+    0.51
+   ],
+   "daily_mean": {
+    "calories": 2400.7,
+    "protein": 97.2,
+    "fat": 130.9,
+    "carbs": 221.2,
+    "fiber": 37.6,
+    "sugar": 34.6,
+    "saturated_fat": 57.2,
+    "cholesterol": 684.2,
+    "sodium": 6431.3,
+    "potassium": 3767.8,
+    "calcium": 1628.6,
+    "iron": 23.9,
+    "magnesium": 460.2,
+    "zinc": 12.7,
+    "vitamin_a": 2002.2,
+    "vitamin_c": 143.7,
+    "vitamin_d": 4.4,
+    "vitamin_b12": 3.6,
+    "folate": 1043.6,
+    "omega3": 0.1
+   },
+   "macro_pct": {
+    "protein": 16.2,
+    "carbs": 36.9,
+    "fat": 49.1,
+    "saturated_fat": 21.4
+   },
+   "rda_coverage_pct": {
+    "fiber": 116,
+    "potassium": 122,
+    "calcium": 161,
+    "iron": 255,
+    "magnesium": 121,
+    "zinc": 130,
+    "vitamin_a": 244,
+    "vitamin_c": 170,
+    "vitamin_d": 29,
+    "vitamin_b12": 148,
+    "folate": 261,
+    "protein": 154
+   },
+   "share_of_days": {
+    "sodium_over_2300": 100,
+    "satfat_over_10pct": 99,
+    "fiber_met": 61
+   }
+  },
+  "high_protein": {
+   "label": "High-protein",
+   "people": 10,
+   "satiety_factor": 0.899,
+   "pool_protein_pct": 34.5,
+   "pool_fiber_per_1000kcal": 14.2,
+   "weight_change_kg_mean": -0.44,
+   "weight_change_kg_range": [
+    -1.02,
+    -0.05
+   ],
+   "daily_mean": {
+    "calories": 1773.7,
+    "protein": 153.6,
+    "fat": 81.9,
+    "carbs": 110.7,
+    "fiber": 25.0,
+    "sugar": 23.2,
+    "saturated_fat": 22.7,
+    "cholesterol": 575.9,
+    "sodium": 4068.7,
+    "potassium": 3697.0,
+    "calcium": 855.3,
+    "iron": 18.3,
+    "magnesium": 401.9,
+    "zinc": 13.4,
+    "vitamin_a": 873.9,
+    "vitamin_c": 111.3,
+    "vitamin_d": 2.8,
+    "vitamin_b12": 5.3,
+    "folate": 523.4,
+    "omega3": 0.3
+   },
+   "macro_pct": {
+    "protein": 34.6,
+    "carbs": 25.0,
+    "fat": 41.6,
+    "saturated_fat": 11.5
+   },
+   "rda_coverage_pct": {
+    "fiber": 92,
+    "potassium": 134,
+    "calcium": 78,
+    "iron": 202,
+    "magnesium": 119,
+    "zinc": 157,
+    "vitamin_a": 118,
+    "vitamin_c": 143,
+    "vitamin_d": 19,
+    "vitamin_b12": 220,
+    "folate": 131,
+    "protein": 262
+   },
+   "share_of_days": {
+    "sodium_over_2300": 98,
+    "satfat_over_10pct": 60,
+    "fiber_met": 33
+   }
+  },
+  "paleo": {
+   "label": "Paleo",
+   "people": 10,
+   "satiety_factor": 0.931,
+   "pool_protein_pct": 30.9,
+   "pool_fiber_per_1000kcal": 10.6,
+   "weight_change_kg_mean": -0.41,
+   "weight_change_kg_range": [
+    -0.98,
+    0.24
+   ],
+   "daily_mean": {
+    "calories": 1990.6,
+    "protein": 149.7,
+    "fat": 120.9,
+    "carbs": 80.0,
+    "fiber": 22.1,
+    "sugar": 23.1,
+    "saturated_fat": 28.4,
+    "cholesterol": 776.5,
+    "sodium": 3703.6,
+    "potassium": 4389.9,
+    "calcium": 508.9,
+    "iron": 15.3,
+    "magnesium": 370.2,
+    "zinc": 17.9,
+    "vitamin_a": 2032.4,
+    "vitamin_c": 194.0,
+    "vitamin_d": 1.9,
+    "vitamin_b12": 6.6,
+    "folate": 402.6,
+    "omega3": 0.3
+   },
+   "macro_pct": {
+    "protein": 30.1,
+    "carbs": 16.1,
+    "fat": 54.7,
+    "saturated_fat": 12.8
+   },
+   "rda_coverage_pct": {
+    "fiber": 72,
+    "potassium": 147,
+    "calcium": 49,
+    "iron": 170,
+    "magnesium": 100,
+    "zinc": 190,
+    "vitamin_a": 255,
+    "vitamin_c": 235,
+    "vitamin_d": 13,
+    "vitamin_b12": 275,
+    "folate": 101,
+    "protein": 226
+   },
+   "share_of_days": {
+    "sodium_over_2300": 92,
+    "satfat_over_10pct": 85,
+    "fiber_met": 13
+   }
+  },
+  "dash": {
+   "label": "DASH",
+   "people": 10,
+   "satiety_factor": 0.907,
+   "pool_protein_pct": 29.8,
+   "pool_fiber_per_1000kcal": 17.9,
+   "weight_change_kg_mean": -0.59,
+   "weight_change_kg_range": [
+    -1.15,
+    -0.04
+   ],
+   "daily_mean": {
+    "calories": 1900.2,
+    "protein": 138.2,
+    "fat": 78.4,
+    "carbs": 166.5,
+    "fiber": 34.9,
+    "sugar": 29.0,
+    "saturated_fat": 15.1,
+    "cholesterol": 517.5,
+    "sodium": 2637.6,
+    "potassium": 4430.4,
+    "calcium": 648.6,
+    "iron": 19.2,
+    "magnesium": 504.6,
+    "zinc": 12.1,
+    "vitamin_a": 1826.4,
+    "vitamin_c": 186.4,
+    "vitamin_d": 1.9,
+    "vitamin_b12": 3.9,
+    "folate": 642.3,
+    "omega3": 0.3
+   },
+   "macro_pct": {
+    "protein": 29.1,
+    "carbs": 35.0,
+    "fat": 37.1,
+    "saturated_fat": 7.2
+   },
+   "rda_coverage_pct": {
+    "fiber": 118,
+    "potassium": 152,
+    "calcium": 62,
+    "iron": 197,
+    "magnesium": 141,
+    "zinc": 133,
+    "vitamin_a": 235,
+    "vitamin_c": 230,
+    "vitamin_d": 12,
+    "vitamin_b12": 162,
+    "folate": 161,
+    "protein": 223
+   },
+   "share_of_days": {
+    "sodium_over_2300": 68,
+    "satfat_over_10pct": 6,
+    "fiber_met": 61
+   }
+  },
+  "carnivore": {
+   "label": "Meat-heavy",
+   "people": 10,
+   "satiety_factor": 0.969,
+   "pool_protein_pct": 30.0,
+   "pool_fiber_per_1000kcal": 2.2,
+   "weight_change_kg_mean": -0.04,
+   "weight_change_kg_range": [
+    -0.29,
+    0.21
+   ],
+   "daily_mean": {
+    "calories": 2124.0,
+    "protein": 160.6,
+    "fat": 150.6,
+    "carbs": 28.8,
+    "fiber": 4.7,
+    "sugar": 4.7,
+    "saturated_fat": 66.1,
+    "cholesterol": 890.9,
+    "sodium": 4538.3,
+    "potassium": 2544.6,
+    "calcium": 657.7,
+    "iron": 13.6,
+    "magnesium": 203.0,
+    "zinc": 24.2,
+    "vitamin_a": 711.7,
+    "vitamin_c": 11.1,
+    "vitamin_d": 3.0,
+    "vitamin_b12": 9.1,
+    "folate": 168.3,
+    "omega3": 0.2
+   },
+   "macro_pct": {
+    "protein": 30.2,
+    "carbs": 5.4,
+    "fat": 63.8,
+    "saturated_fat": 28.0
+   },
+   "rda_coverage_pct": {
+    "fiber": 16,
+    "potassium": 87,
+    "calcium": 63,
+    "iron": 141,
+    "magnesium": 57,
+    "zinc": 265,
+    "vitamin_a": 92,
+    "vitamin_c": 14,
+    "vitamin_d": 20,
+    "vitamin_b12": 378,
+    "folate": 42,
+    "protein": 269
+   },
+   "share_of_days": {
+    "sodium_over_2300": 100,
+    "satfat_over_10pct": 100,
+    "fiber_met": 0
+   }
+  },
+  "if_16_8": {
+   "label": "16:8 fasting",
+   "people": 10,
+   "satiety_factor": 0.979,
+   "pool_protein_pct": 20.9,
+   "pool_fiber_per_1000kcal": 11.1,
+   "weight_change_kg_mean": -0.09,
+   "weight_change_kg_range": [
+    -0.45,
+    0.37
+   ],
+   "daily_mean": {
+    "calories": 1823.9,
+    "protein": 93.5,
+    "fat": 98.0,
+    "carbs": 148.0,
+    "fiber": 21.6,
+    "sugar": 27.4,
+    "saturated_fat": 29.3,
+    "cholesterol": 365.8,
+    "sodium": 3928.4,
+    "potassium": 2788.1,
+    "calcium": 718.9,
+    "iron": 14.4,
+    "magnesium": 283.3,
+    "zinc": 10.9,
+    "vitamin_a": 833.6,
+    "vitamin_c": 156.1,
+    "vitamin_d": 1.9,
+    "vitamin_b12": 3.1,
+    "folate": 509.4,
+    "omega3": 0.0
+   },
+   "macro_pct": {
+    "protein": 20.5,
+    "carbs": 32.5,
+    "fat": 48.4,
+    "saturated_fat": 14.5
+   },
+   "rda_coverage_pct": {
+    "fiber": 80,
+    "potassium": 101,
+    "calcium": 69,
+    "iron": 128,
+    "magnesium": 84,
+    "zinc": 128,
+    "vitamin_a": 113,
+    "vitamin_c": 200,
+    "vitamin_d": 13,
+    "vitamin_b12": 131,
+    "folate": 127,
+    "protein": 168
+   },
+   "share_of_days": {
+    "sodium_over_2300": 95,
+    "satfat_over_10pct": 87,
+    "fiber_met": 24
+   }
+  }
+ },
+ "runtime_s": 77.5,
+ "nutriterm_check_max_kcal_diff_pct": 0.02
+}

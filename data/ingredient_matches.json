@@ -1,0 +1,2449 @@
+{
+ "egg whole": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh",
+  "query": "egg whole"
+ },
+ "tortilla corn": {
+  "food_id": 177745,
+  "description": "Tortilla, corn",
+  "query": "tortilla corn"
+ },
+ "black beans canned drained": {
+  "food_id": 175238,
+  "description": "Beans, black, mature seeds, canned, low sodium",
+  "query": "black beans"
+ },
+ "sausage pork raw": {
+  "food_id": 173859,
+  "description": "Sausage, pork, chorizo, link or ground, raw",
+  "query": "sausage pork raw"
+ },
+ "cheese cheddar shredded": {
+  "food_id": 175631,
+  "description": "Cheese, Cheddar",
+  "query": "cheese cheddar"
+ },
+ "butter": {
+  "food_id": 173410,
+  "description": "Butter, salted",
+  "query": "butter"
+ },
+ "vegetable oil": {
+  "food_id": 172370,
+  "description": "Oil, vegetable, soybean, refined",
+  "query": "vegetable oil"
+ },
+ "salt table": {
+  "food_id": 173468,
+  "description": "Salt, table",
+  "query": "salt table"
+ },
+ "black pepper": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black",
+  "query": "black pepper"
+ },
+ "salsa tomato": {
+  "food_id": 179658,
+  "description": "Salsa, NFS",
+  "query": "salsa"
+ },
+ "pasta linguine dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched",
+  "query": "pasta"
+ },
+ "shrimp raw": {
+  "food_id": 175179,
+  "description": "Crustaceans, shrimp, raw",
+  "query": "shrimp raw"
+ },
+ "olive oil": {
+  "food_id": 180108,
+  "description": "Olive oil",
+  "query": "olive oil"
+ },
+ "garlic cloves raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw",
+  "query": "garlic"
+ },
+ "lemon juice": {
+  "food_id": 179102,
+  "description": "Lemon juice, 100%, NS as to form",
+  "query": "lemon juice"
+ },
+ "parsley fresh": {
+  "food_id": 170416,
+  "description": "Parsley, fresh",
+  "query": "parsley fresh"
+ },
+ "beef flank steak raw": {
+  "food_id": 174776,
+  "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, all grades, raw",
+  "query": "beef flank steak raw"
+ },
+ "broccoli raw": {
+  "food_id": 169330,
+  "description": "Broccoli, flower clusters, raw",
+  "query": "broccoli raw"
+ },
+ "carrots raw": {
+  "food_id": 170393,
+  "description": "Carrots, raw",
+  "query": "carrots raw"
+ },
+ "soy sauce": {
+  "food_id": 177364,
+  "description": "Soy sauce",
+  "query": "soy sauce"
+ },
+ "brown sugar": {
+  "food_id": 168833,
+  "description": "Sugars, brown",
+  "query": "brown sugar"
+ },
+ "ginger fresh": {
+  "food_id": 169231,
+  "description": "Ginger root, raw",
+  "query": "ginger"
+ },
+ "sesame oil": {
+  "food_id": 171016,
+  "description": "Oil, sesame, salad or cooking",
+  "query": "sesame oil"
+ },
+ "cornstarch": {
+  "food_id": 169698,
+  "description": "Cornstarch",
+  "query": "cornstarch"
+ },
+ "rice white long-grain cooked": {
+  "food_id": 168878,
+  "description": "Rice, white, long-grain, regular, enriched, cooked",
+  "query": "rice white long-grain cooked"
+ },
+ "pasta penne dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched",
+  "query": "pasta"
+ },
+ "chicken breast raw": {
+  "food_id": 171077,
+  "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+  "query": "chicken breast raw"
+ },
+ "heavy cream": {
+  "food_id": 175519,
+  "description": "Cream, heavy",
+  "query": "heavy cream"
+ },
+ "parmesan cheese": {
+  "food_id": 170848,
+  "description": "Cheese, parmesan, hard",
+  "query": "parmesan cheese"
+ },
+ "spinach raw": {
+  "food_id": 168462,
+  "description": "Spinach, raw",
+  "query": "spinach raw"
+ },
+ "oregano dried": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried",
+  "query": "oregano dried"
+ },
+ "ground beef cooked": {
+  "food_id": 171800,
+  "description": "Beef, ground, 80% lean meat / 20% fat, loaf, cooked, baked",
+  "query": "ground beef cooked"
+ },
+ "flour tortilla": {
+  "food_id": 167535,
+  "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+  "query": "flour tortilla"
+ },
+ "cheddar cheese": {
+  "food_id": 175631,
+  "description": "Cheese, Cheddar",
+  "query": "cheddar cheese"
+ },
+ "pork loin raw": {
+  "food_id": 168230,
+  "description": "Pork, fresh, loin, whole, separable lean only, raw",
+  "query": "pork loin raw"
+ },
+ "honey": {
+  "food_id": 169640,
+  "description": "Honey",
+  "query": "honey"
+ },
+ "bread white loaf": {
+  "food_id": 177520,
+  "description": "Bread, white",
+  "query": "bread white"
+ },
+ "garlic cloves": {
+  "food_id": 169230,
+  "description": "Garlic, raw",
+  "query": "garlic"
+ },
+ "mushrooms button raw": {
+  "food_id": 169251,
+  "description": "Mushrooms, white, raw",
+  "query": "mushrooms"
+ },
+ "ground beef": {
+  "food_id": 175776,
+  "description": "Beef, ground"
+ },
+ "pasta macaroni dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "onion yellow raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "tomatoes diced canned drained": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "spice mix": {
+  "food_id": 172243,
+  "description": "Seasoning mix, dry, taco, original"
+ },
+ "cilantro fresh": {
+  "food_id": 179704,
+  "description": "Cilantro, raw"
+ },
+ "garlic clove": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "avocado": {
+  "food_id": 171705,
+  "description": "Avocados, raw, all commercial varieties"
+ },
+ "bread white": {
+  "food_id": 177520,
+  "description": "Bread, white"
+ },
+ "edamame frozen": {
+  "food_id": 168410,
+  "description": "Edamame, frozen, unprepared"
+ },
+ "red pepper flakes": {
+  "food_id": 170106,
+  "description": "Peppers, hot chili, red, raw"
+ },
+ "sesame seeds": {
+  "food_id": 170150,
+  "description": "Seeds, sesame seeds, whole, dried"
+ },
+ "bell pepper red raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "onion red raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "garlic clove raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "cumin seed": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "paprika smoked": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "yogurt greek plain": {
+  "food_id": 171304,
+  "description": "Yogurt, Greek, plain, whole milk"
+ },
+ "lime juice": {
+  "food_id": 179106,
+  "description": "Lime juice, 100%, freshly squeezed"
+ },
+ "beans white canned drained": {
+  "food_id": 175204,
+  "description": "Beans, white, mature seeds, canned"
+ },
+ "eggs whole": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh"
+ },
+ "black pepper ground": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black"
+ },
+ "feta cheese": {
+  "food_id": 173420,
+  "description": "Cheese, feta"
+ },
+ "oats rolled raw": {
+  "food_id": 173904,
+  "description": "Cereals, oats, regular and quick, not fortified, dry"
+ },
+ "water": {
+  "food_id": 174158,
+  "description": "Water, bottled, generic"
+ },
+ "miso paste": {
+  "food_id": 172442,
+  "description": "Miso"
+ },
+ "green onion": {
+  "food_id": 179716,
+  "description": "Onions, green, raw"
+ },
+ "egg large": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh"
+ },
+ "chickpeas canned drained": {
+  "food_id": 173801,
+  "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water"
+ },
+ "tuna canned in oil drained": {
+  "food_id": 173708,
+  "description": "Fish, tuna, light, canned in oil, drained solids"
+ },
+ "cucumber raw": {
+  "food_id": 179706,
+  "description": "Cucumber, raw"
+ },
+ "tomato cherry raw": {
+  "food_id": 170457,
+  "description": "Tomatoes, red, ripe, raw, year round average"
+ },
+ "ground beef lean raw": {
+  "food_id": 171790,
+  "description": "Beef, ground, 95% lean meat / 5% fat, raw"
+ },
+ "lentils dry": {
+  "food_id": 172420,
+  "description": "Lentils, raw"
+ },
+ "garlic raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "tomato paste": {
+  "food_id": 170459,
+  "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)"
+ },
+ "paprika": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "pork tenderloin raw": {
+  "food_id": 168312,
+  "description": "Pork, fresh, loin, tenderloin, separable lean and fat, raw"
+ },
+ "red bell pepper raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "white beans canned drained": {
+  "food_id": 175249,
+  "description": "Beans, white, mature seeds, cooked, boiled, with salt"
+ },
+ "pasta orzo dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "vegetable broth": {
+  "food_id": 171583,
+  "description": "Soup, vegetable broth, ready to serve"
+ },
+ "cod fillet raw": {
+  "food_id": 171955,
+  "description": "Fish, cod, Atlantic, raw"
+ },
+ "parmesan cheese grated": {
+  "food_id": 175650,
+  "description": "Cheese, Parmesan, dry grated"
+ },
+ "pasta whole wheat raw": {
+  "food_id": 169738,
+  "description": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)"
+ },
+ "zucchini raw": {
+  "food_id": 169291,
+  "description": "Squash, summer, zucchini, includes skin, raw"
+ },
+ "tomato crushed": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "chorizo meat": {
+  "food_id": 173859,
+  "description": "Sausage, pork, chorizo, link or ground, raw"
+ },
+ "tomatoes crushed canned": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "tomato crushed canned": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "parsley": {
+  "food_id": 170416,
+  "description": "Parsley, fresh"
+ },
+ "tomatoes cherry raw": {
+  "food_id": 170457,
+  "description": "Tomatoes, red, ripe, raw, year round average"
+ },
+ "bread whole grain": {
+  "food_id": 168013,
+  "description": "Bread, multi-grain (includes whole-grain)"
+ },
+ "beef sirloin raw": {
+  "food_id": 174055,
+  "description": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw"
+ },
+ "flour all-purpose": {
+  "food_id": 168894,
+  "description": "Wheat flour, white, all-purpose, enriched, bleached"
+ },
+ "baking powder": {
+  "food_id": 172805,
+  "description": "Leavening agents, baking powder, low-sodium"
+ },
+ "sugar white": {
+  "food_id": 180180,
+  "description": "Sugar, white, granulated or lump"
+ },
+ "milk buttermilk": {
+  "food_id": 172225,
+  "description": "Milk, buttermilk, fluid, whole"
+ },
+ "sausage breakfast raw": {
+  "food_id": 174616,
+  "description": "Sausage, breakfast sausage, beef, pre-cooked, unprepared"
+ },
+ "milk whole": {
+  "food_id": 175307,
+  "description": "Milk, whole"
+ },
+ "pepper black": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black"
+ },
+ "bacon cooked": {
+  "food_id": 175807,
+  "description": "Bacon, NS as to type of meat, cooked"
+ },
+ "pork ground": {
+  "food_id": 175785,
+  "description": "Pork, ground"
+ },
+ "potato russet": {
+  "food_id": 170027,
+  "description": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "onion yellow": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "apple raw": {
+  "food_id": 179137,
+  "description": "Apple, raw"
+ },
+ "mustard dijon": {
+  "food_id": 172234,
+  "description": "Mustard, prepared, yellow"
+ },
+ "ground beef raw": {
+  "food_id": 175775,
+  "description": "Beef, ground, raw"
+ },
+ "macaroni pasta dry": {
+  "food_id": 168903,
+  "description": "Macaroni, vegetable, enriched, dry"
+ },
+ "beef broth": {
+  "food_id": 171179,
+  "description": "Soup, SWANSON, beef broth, lower sodium"
+ },
+ "pork shoulder raw": {
+  "food_id": 167843,
+  "description": "Pork, fresh, shoulder, whole, separable lean and fat, raw"
+ },
+ "barbecue sauce": {
+  "food_id": 174523,
+  "description": "Sauce, barbecue"
+ },
+ "chili powder": {
+  "food_id": 171319,
+  "description": "Spices, chili powder"
+ },
+ "bread roll": {
+  "food_id": 177581,
+  "description": "Roll, egg bread"
+ },
+ "cabbage raw": {
+  "food_id": 169975,
+  "description": "Cabbage, raw"
+ },
+ "mayonnaise": {
+  "food_id": 180126,
+  "description": "Mayonnaise, regular"
+ },
+ "vinegar": {
+  "food_id": 179273,
+  "description": "Vinegar"
+ },
+ "ginger raw": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "green onions raw": {
+  "food_id": 179716,
+  "description": "Onions, green, raw"
+ },
+ "taco seasoning mix": {
+  "food_id": 172243,
+  "description": "Seasoning mix, dry, taco, original"
+ },
+ "hard taco shell": {
+  "food_id": 170689,
+  "description": "Fast foods, taco with beef, cheese and lettuce, hard shell"
+ },
+ "lettuce": {
+  "food_id": 169248,
+  "description": "Lettuce, iceberg (includes crisphead types), raw"
+ },
+ "tomato diced": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "bacon": {
+  "food_id": 180178,
+  "description": "Bacon, for use on a sandwich"
+ },
+ "eggs": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh"
+ },
+ "garlic powder": {
+  "food_id": 171325,
+  "description": "Spices, garlic powder"
+ },
+ "salmon smoked": {
+  "food_id": 171985,
+  "description": "Fish, salmon, chinook, smoked, (lox), regular"
+ },
+ "chives": {
+  "food_id": 169994,
+  "description": "Chives, raw"
+ },
+ "pumpkin seeds": {
+  "food_id": 170556,
+  "description": "Seeds, pumpkin and squash seed kernels, dried"
+ },
+ "mixed greens": {
+  "food_id": 179714,
+  "description": "Mixed salad greens, raw"
+ },
+ "beef sirloin steak raw": {
+  "food_id": 168726,
+  "description": "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw"
+ },
+ "arugula": {
+  "food_id": 169387,
+  "description": "Arugula, raw"
+ },
+ "balsamic vinegar": {
+  "food_id": 172241,
+  "description": "Vinegar, balsamic"
+ },
+ "salsa verde": {
+  "food_id": 179665,
+  "description": "Salsa verde or salsa, green"
+ },
+ "cumin seeds": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "cilantro": {
+  "food_id": 179704,
+  "description": "Cilantro, raw"
+ },
+ "rosemary fresh": {
+  "food_id": 173473,
+  "description": "Rosemary, fresh"
+ },
+ "rosemary dried": {
+  "food_id": 171333,
+  "description": "Spices, rosemary, dried"
+ },
+ "chicken thigh raw": {
+  "food_id": 172385,
+  "description": "Chicken, broilers or fryers, thigh, meat and skin, raw"
+ },
+ "asparagus raw": {
+  "food_id": 168389,
+  "description": "Asparagus, raw"
+ },
+ "red chili flakes": {
+  "food_id": 170106,
+  "description": "Peppers, hot chili, red, raw"
+ },
+ "beef chuck raw": {
+  "food_id": 171206,
+  "description": "Beef, chuck for stew, separable lean and fat, all grades, raw"
+ },
+ "mushrooms cremini raw": {
+  "food_id": 179715,
+  "description": "Mushrooms, raw"
+ },
+ "sausage smoked": {
+  "food_id": 172954,
+  "description": "Sausage, Polish, pork and beef, smoked"
+ },
+ "bell pepper raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "spice seasoning": {
+  "food_id": 171331,
+  "description": "Spices, poultry seasoning"
+ },
+ "ground turkey raw": {
+  "food_id": 171505,
+  "description": "Turkey, Ground, raw"
+ },
+ "grits cooked": {
+  "food_id": 171673,
+  "description": "Cereals, corn grits, yellow, regular, quick, enriched, cooked with water, with salt"
+ },
+ "tofu firm": {
+  "food_id": 172475,
+  "description": "Tofu, raw, firm, prepared with calcium sulfate"
+ },
+ "turmeric powder": {
+  "food_id": 172231,
+  "description": "Spices, turmeric, ground"
+ },
+ "green onion raw": {
+  "food_id": 170005,
+  "description": "Onions, spring or scallions (includes tops and bulb), raw"
+ },
+ "paprika powder": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "oats rolled dry": {
+  "food_id": 173904,
+  "description": "Cereals, oats, regular and quick, not fortified, dry"
+ },
+ "bread sourdough": {
+  "food_id": 172675,
+  "description": "Bread, french or vienna (includes sourdough)"
+ },
+ "tahini": {
+  "food_id": 170189,
+  "description": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+ },
+ "lentils red dry": {
+  "food_id": 174284,
+  "description": "Lentils, pink or red, raw"
+ },
+ "sweet potato raw": {
+  "food_id": 168482,
+  "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+ },
+ "coconut milk canned": {
+  "food_id": 170173,
+  "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+ },
+ "curry powder": {
+  "food_id": 170924,
+  "description": "Spices, curry powder"
+ },
+ "coconut oil": {
+  "food_id": 180104,
+  "description": "Coconut oil"
+ },
+ "quinoa dry": {
+  "food_id": 168874,
+  "description": "Quinoa, uncooked"
+ },
+ "pasta whole wheat dry": {
+  "food_id": 169738,
+  "description": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)"
+ },
+ "maple syrup": {
+  "food_id": 170276,
+  "description": "Syrup, maple, Canadian"
+ },
+ "ginger root raw": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "tofu extra firm": {
+  "food_id": 173762,
+  "description": "Vitasoy USA, Organic Nasoya Extra Firm Tofu"
+ },
+ "coconut milk": {
+  "food_id": 177490,
+  "description": "Coconut milk, used in cooking"
+ },
+ "cumin seed ground": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "cilantro raw": {
+  "food_id": 179704,
+  "description": "Cilantro, raw"
+ },
+ "cumin powder": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "coriander powder": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "edamame shelled frozen": {
+  "food_id": 168410,
+  "description": "Edamame, frozen, unprepared"
+ },
+ "green onions": {
+  "food_id": 179716,
+  "description": "Onions, green, raw"
+ },
+ "pasta dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "tomato sauce": {
+  "food_id": 169074,
+  "description": "Tomato sauce, canned, no salt added"
+ },
+ "basil fresh": {
+  "food_id": 172232,
+  "description": "Basil, fresh"
+ },
+ "avocado raw": {
+  "food_id": 179145,
+  "description": "Avocado, raw"
+ },
+ "eggs whole raw": {
+  "food_id": 177074,
+  "description": "Egg, whole, raw"
+ },
+ "paneer cheese": {
+  "food_id": 175662,
+  "description": "Cheese, paneer"
+ },
+ "pasta rotini dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "pimentos": {
+  "food_id": 168559,
+  "description": "Pimento, canned"
+ },
+ "celery raw": {
+  "food_id": 169988,
+  "description": "Celery, raw"
+ },
+ "cheese halloumi": {
+  "food_id": 173420,
+  "description": "Cheese, feta"
+ },
+ "corn tortilla": {
+  "food_id": 177745,
+  "description": "Tortilla, corn"
+ },
+ "yellow onion raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "cumin seeds ground": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "cheese feta": {
+  "food_id": 173420,
+  "description": "Cheese, feta"
+ },
+ "pasta spaghetti dry": {
+  "food_id": 171192,
+  "description": "Sauce, pasta, spaghetti/marinara, ready-to-serve"
+ },
+ "lemon zest": {
+  "food_id": 167749,
+  "description": "Lemon peel, raw"
+ },
+ "peppers roasted canned": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "yogurt greek": {
+  "food_id": 175344,
+  "description": "Yogurt, Greek, whole milk, plain"
+ },
+ "pepper red raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "lentils cooked": {
+  "food_id": 172421,
+  "description": "Lentils, mature seeds, cooked, boiled, without salt"
+ },
+ "ground turkey breast raw": {
+  "food_id": 172847,
+  "description": "Turkey, ground, fat free, raw"
+ },
+ "sweet potato, raw": {
+  "food_id": 168482,
+  "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+ },
+ "red bell pepper, raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "onion, raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "salt, table": {
+  "food_id": 173468,
+  "description": "Salt, table"
+ },
+ "black pepper, ground": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black"
+ },
+ "quinoa raw": {
+  "food_id": 168874,
+  "description": "Quinoa, uncooked"
+ },
+ "red onion raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "onion raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "tomato raw": {
+  "food_id": 179641,
+  "description": "Tomatoes, raw"
+ },
+ "coriander seed": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "cumin": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "corn tortillas": {
+  "food_id": 177745,
+  "description": "Tortilla, corn"
+ },
+ "tortilla flour": {
+  "food_id": 167535,
+  "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable"
+ },
+ "greek yogurt": {
+  "food_id": 171304,
+  "description": "Yogurt, Greek, plain, whole milk"
+ },
+ "lamb ground raw": {
+  "food_id": 174370,
+  "description": "Lamb, ground, raw"
+ },
+ "coriander seed ground": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "chicken broth": {
+  "food_id": 174536,
+  "description": "Soup, chicken broth, ready-to-serve"
+ },
+ "herbs dried": {
+  "food_id": 173232,
+  "description": "Beverages, tea, herb, other than chamomile, brewed"
+ },
+ "garlic minced": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "pork chop raw": {
+  "food_id": 168263,
+  "description": "Pork, fresh, loin, center loin (chops), boneless, separable lean only, raw"
+ },
+ "apple cider vinegar": {
+  "food_id": 173469,
+  "description": "Vinegar, cider"
+ },
+ "cottage cheese": {
+  "food_id": 172182,
+  "description": "Cheese, cottage, lowfat, 2% milkfat"
+ },
+ "ground pork raw": {
+  "food_id": 167902,
+  "description": "Pork, fresh, ground, raw"
+ },
+ "sweet potatoes raw": {
+  "food_id": 168015,
+  "description": "Sweet Potatoes, french fried, crosscut, frozen, unprepared"
+ },
+ "chorizo raw": {
+  "food_id": 173859,
+  "description": "Sausage, pork, chorizo, link or ground, raw"
+ },
+ "zucchini": {
+  "food_id": 169291,
+  "description": "Squash, summer, zucchini, includes skin, raw"
+ },
+ "rosemary": {
+  "food_id": 173473,
+  "description": "Rosemary, fresh"
+ },
+ "beef chuck roast raw": {
+  "food_id": 168668,
+  "description": "Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8\" fat, choice, raw"
+ },
+ "carrot raw": {
+  "food_id": 170393,
+  "description": "Carrots, raw"
+ },
+ "potatoes yellow raw": {
+  "food_id": 170026,
+  "description": "Potatoes, flesh and skin, raw"
+ },
+ "olives kalamata pitted": {
+  "food_id": 180012,
+  "description": "Olives, black"
+ },
+ "almonds raw": {
+  "food_id": 177408,
+  "description": "Almonds, unroasted"
+ },
+ "chia seeds": {
+  "food_id": 170554,
+  "description": "Seeds, chia seeds, dried"
+ },
+ "milk whole_milk": {
+  "food_id": 175309,
+  "description": "Milk, low fat (1%)"
+ },
+ "yogurt nonfat": {
+  "food_id": 170894,
+  "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)"
+ },
+ "blueberries raw": {
+  "food_id": 171711,
+  "description": "Blueberries, raw"
+ },
+ "walnuts": {
+  "food_id": 177453,
+  "description": "Walnuts, excluding honey roasted"
+ },
+ "cinnamon": {
+  "food_id": 171320,
+  "description": "Spices, cinnamon, ground"
+ },
+ "vanilla extract": {
+  "food_id": 173471,
+  "description": "Vanilla extract"
+ },
+ "tomato sun-dried": {
+  "food_id": 169384,
+  "description": "Tomatoes, sun-dried, packed in oil, drained"
+ },
+ "chicken broth low sodium": {
+  "food_id": 171609,
+  "description": "Soup, chicken broth, low sodium, canned"
+ },
+ "tuna canned in water drained": {
+  "food_id": 173709,
+  "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)"
+ },
+ "bulgur wheat raw": {
+  "food_id": 170688,
+  "description": "Bulgur, dry"
+ },
+ "walnuts unsalted": {
+  "food_id": 177453,
+  "description": "Walnuts, excluding honey roasted"
+ },
+ "soy sauce low sodium": {
+  "food_id": 177365,
+  "description": "Soy sauce, reduced sodium"
+ },
+ "brown rice cooked": {
+  "food_id": 178336,
+  "description": "Rice, brown, cooked, no added fat"
+ },
+ "tofu extra-firm": {
+  "food_id": 173762,
+  "description": "Vitasoy USA, Organic Nasoya Extra Firm Tofu"
+ },
+ "tomatoes diced canned": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "green beans, raw": {
+  "food_id": 179691,
+  "description": "Green beans, raw"
+ },
+ "garlic, raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "oregano, dried": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "tortilla whole wheat": {
+  "food_id": 177747,
+  "description": "Tortilla, whole wheat"
+ },
+ "almonds slivered unsalted": {
+  "food_id": 177411,
+  "description": "Almonds, unsalted"
+ },
+ "parsley raw": {
+  "food_id": 170416,
+  "description": "Parsley, fresh"
+ },
+ "couscous whole wheat dry": {
+  "food_id": 169699,
+  "description": "Couscous, dry"
+ },
+ "turkey breast deli sliced": {
+  "food_id": 174572,
+  "description": "Turkey breast, low salt, prepackaged or deli, luncheon meat"
+ },
+ "walnuts raw": {
+  "food_id": 170187,
+  "description": "Nuts, walnuts, english"
+ },
+ "sesame seeds toasted": {
+  "food_id": 170151,
+  "description": "Seeds, sesame seeds, whole, roasted and toasted"
+ },
+ "yogurt plain nonfat": {
+  "food_id": 170894,
+  "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)"
+ },
+ "potato russet raw": {
+  "food_id": 170027,
+  "description": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "pork sausage raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "pepperoni": {
+  "food_id": 174575,
+  "description": "Pepperoni, beef and pork, sliced"
+ },
+ "bacon raw": {
+  "food_id": 175807,
+  "description": "Bacon, NS as to type of meat, cooked"
+ },
+ "cheese parmesan": {
+  "food_id": 171247,
+  "description": "Cheese, parmesan, grated"
+ },
+ "sage fresh": {
+  "food_id": 170935,
+  "description": "Spices, sage, ground"
+ },
+ "bread burger bun": {
+  "food_id": 176940,
+  "description": "Turkey or chicken burger, on white bun"
+ },
+ "mustard yellow": {
+  "food_id": 172234,
+  "description": "Mustard, prepared, yellow"
+ },
+ "lentils brown dry": {
+  "food_id": 172420,
+  "description": "Lentils, raw"
+ },
+ "ground beef 80/20 raw": {
+  "food_id": 175776,
+  "description": "Beef, ground"
+ },
+ "cayenne pepper": {
+  "food_id": 170932,
+  "description": "Spices, pepper, red or cayenne"
+ },
+ "parsley dried": {
+  "food_id": 170930,
+  "description": "Spices, parsley, dried"
+ },
+ "egg whole raw": {
+  "food_id": 177074,
+  "description": "Egg, whole, raw"
+ },
+ "potato yellow raw": {
+  "food_id": 170026,
+  "description": "Potatoes, flesh and skin, raw"
+ },
+ "pine nuts": {
+  "food_id": 170591,
+  "description": "Nuts, pine nuts, dried"
+ },
+ "rice white long-grain raw": {
+  "food_id": 168877,
+  "description": "Rice, white, long-grain, regular, raw, enriched"
+ },
+ "peas frozen": {
+  "food_id": 170016,
+  "description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)"
+ },
+ "ginger": {
+  "food_id": 170926,
+  "description": "Spices, ginger, ground"
+ },
+ "potatoes white raw": {
+  "food_id": 170027,
+  "description": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "thyme dried": {
+  "food_id": 170938,
+  "description": "Spices, thyme, dried"
+ },
+ "sausage smoked raw": {
+  "food_id": 172954,
+  "description": "Sausage, Polish, pork and beef, smoked"
+ },
+ "sausage_italian_raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "kale_raw": {
+  "food_id": 168421,
+  "description": "Kale, raw"
+ },
+ "garlic_raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "olive_oil": {
+  "food_id": 171413,
+  "description": "Oil, olive, salad or cooking"
+ },
+ "chicken_broth": {
+  "food_id": 174536,
+  "description": "Soup, chicken broth, ready-to-serve"
+ },
+ "tomatoes_crushed_canned": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "red_pepper_flakes": {
+  "food_id": 170932,
+  "description": "Spices, pepper, red or cayenne"
+ },
+ "salt_table": {
+  "food_id": 173468,
+  "description": "Salt, table"
+ },
+ "black_pepper_ground": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black"
+ },
+ "parmesan_cheese_grated": {
+  "food_id": 175650,
+  "description": "Cheese, Parmesan, dry grated"
+ },
+ "blueberries": {
+  "food_id": 171711,
+  "description": "Blueberries, raw"
+ },
+ "pecans": {
+  "food_id": 177446,
+  "description": "Pecans, unsalted"
+ },
+ "fennel bulb raw": {
+  "food_id": 179701,
+  "description": "Fennel bulb, raw"
+ },
+ "potato white raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "tomato cherry": {
+  "food_id": 170457,
+  "description": "Tomatoes, red, ripe, raw, year round average"
+ },
+ "chives raw": {
+  "food_id": 169994,
+  "description": "Chives, raw"
+ },
+ "ground beef, lean": {
+  "food_id": 171790,
+  "description": "Beef, ground, 95% lean meat / 5% fat, raw"
+ },
+ "spinach, raw": {
+  "food_id": 168462,
+  "description": "Spinach, raw"
+ },
+ "eggs, large": {
+  "food_id": 177074,
+  "description": "Egg, whole, raw"
+ },
+ "kale raw": {
+  "food_id": 168421,
+  "description": "Kale, raw"
+ },
+ "garlic": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "oregano": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "salt": {
+  "food_id": 173468,
+  "description": "Salt, table"
+ },
+ "sardines canned in oil": {
+  "food_id": 175139,
+  "description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+ },
+ "shallot raw": {
+  "food_id": 170499,
+  "description": "Shallots, raw"
+ },
+ "tomatoes crushed": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "sardines canned in oil drained": {
+  "food_id": 175139,
+  "description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+ },
+ "beans cannellini canned drained": {
+  "food_id": 173745,
+  "description": "Beans, navy, mature seeds, raw"
+ },
+ "paprika ground": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "rice jasmine raw": {
+  "food_id": 168877,
+  "description": "Rice, white, long-grain, regular, raw, enriched"
+ },
+ "yellow bell pepper raw": {
+  "food_id": 169383,
+  "description": "Peppers, sweet, yellow, raw"
+ },
+ "vegetable stock": {
+  "food_id": 170064,
+  "description": "Vegetables, mixed, canned, solids and liquids"
+ },
+ "red wine vinegar": {
+  "food_id": 172240,
+  "description": "Vinegar, red wine"
+ },
+ "pasta pasta dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "capers canned drained": {
+  "food_id": 172238,
+  "description": "Capers, canned"
+ },
+ "sea bass fillet raw": {
+  "food_id": 175142,
+  "description": "Fish, sea bass, mixed species, raw"
+ },
+ "tomato canned diced": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "broth vegetable": {
+  "food_id": 171583,
+  "description": "Soup, vegetable broth, ready to serve"
+ },
+ "sun dried tomatoes": {
+  "food_id": 168567,
+  "description": "Tomatoes, sun-dried"
+ },
+ "salmon fillet raw": {
+  "food_id": 173689,
+  "description": "Fish, salmon, chum, raw"
+ },
+ "green beans raw": {
+  "food_id": 179691,
+  "description": "Green beans, raw"
+ },
+ "red peppers roasted": {
+  "food_id": 168549,
+  "description": "Peppers, sweet, red, frozen, chopped, boiled, drained, with salt"
+ },
+ "cannellini beans canned drained": {
+  "food_id": 177279,
+  "description": "White beans, from canned, no added fat"
+ },
+ "tilapia fillet raw": {
+  "food_id": 175176,
+  "description": "Fish, tilapia, raw"
+ },
+ "sweet potato": {
+  "food_id": 168482,
+  "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+ },
+ "bell pepper green raw": {
+  "food_id": 170427,
+  "description": "Peppers, sweet, green, raw"
+ },
+ "sugar white granulated": {
+  "food_id": 180180,
+  "description": "Sugar, white, granulated or lump"
+ },
+ "buttermilk": {
+  "food_id": 172225,
+  "description": "Milk, buttermilk, fluid, whole"
+ },
+ "cheese cheddar": {
+  "food_id": 175631,
+  "description": "Cheese, Cheddar"
+ },
+ "potatoes frozen diced": {
+  "food_id": 170043,
+  "description": "Potatoes, hash brown, frozen, plain, unprepared"
+ },
+ "sausage links raw": {
+  "food_id": 174600,
+  "description": "Sausage, turkey, breakfast links, mild, raw"
+ },
+ "scallion": {
+  "food_id": 170005,
+  "description": "Onions, spring or scallions (includes tops and bulb), raw"
+ },
+ "dill": {
+  "food_id": 172233,
+  "description": "Dill weed, fresh"
+ },
+ "celery": {
+  "food_id": 169988,
+  "description": "Celery, raw"
+ },
+ "onion red": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "bread whole wheat": {
+  "food_id": 172688,
+  "description": "Bread, whole-wheat, commercially prepared"
+ },
+ "potatoes russet raw": {
+  "food_id": 170027,
+  "description": "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "sausage ground raw": {
+  "food_id": 173859,
+  "description": "Sausage, pork, chorizo, link or ground, raw"
+ },
+ "potatoes, frozen diced": {
+  "food_id": 170453,
+  "description": "Potatoes, o'brien, frozen, unprepared"
+ },
+ "green bell pepper": {
+  "food_id": 170427,
+  "description": "Peppers, sweet, green, raw"
+ },
+ "onion": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "cheddar cheese, shredded": {
+  "food_id": 175631,
+  "description": "Cheese, Cheddar"
+ },
+ "bread bun": {
+  "food_id": 176940,
+  "description": "Turkey or chicken burger, on white bun"
+ },
+ "cabbage mix raw": {
+  "food_id": 169975,
+  "description": "Cabbage, raw"
+ },
+ "sausage italian smoked": {
+  "food_id": 174604,
+  "description": "Sausage, Italian, turkey, smoked"
+ },
+ "ketchup": {
+  "food_id": 179655,
+  "description": "Ketchup"
+ },
+ "sausage italian raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "cheese parmesan grated": {
+  "food_id": 175650,
+  "description": "Cheese, Parmesan, dry grated"
+ },
+ "sausage smoked turkey raw": {
+  "food_id": 174606,
+  "description": "Sausage, turkey, hot, smoked"
+ },
+ "cajun seasoning mix": {
+  "food_id": 171331,
+  "description": "Spices, poultry seasoning"
+ },
+ "pasta wheat dry": {
+  "food_id": 169738,
+  "description": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)"
+ },
+ "turkey breast raw": {
+  "food_id": 174515,
+  "description": "Turkey, retail parts, breast, meat only, raw"
+ },
+ "lettuce romaine": {
+  "food_id": 179512,
+  "description": "Romaine lettuce, raw"
+ },
+ "pimentos canned drained": {
+  "food_id": 170110,
+  "description": "Peppers, sweet, red, cooked, boiled, drained, without salt"
+ },
+ "mustard": {
+  "food_id": 180007,
+  "description": "Mustard"
+ },
+ "potato white baby raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "worcestershire sauce": {
+  "food_id": 171610,
+  "description": "Sauce, worcestershire"
+ },
+ "salt kosher": {
+  "food_id": 173468,
+  "description": "Salt, table"
+ },
+ "turkey breast deli meat": {
+  "food_id": 174572,
+  "description": "Turkey breast, low salt, prepackaged or deli, luncheon meat"
+ },
+ "swiss cheese": {
+  "food_id": 171251,
+  "description": "Cheese, swiss"
+ },
+ "red peppers roasted canned drained": {
+  "food_id": 170515,
+  "description": "Peppers, sweet, red, cooked, boiled, drained, with salt"
+ },
+ "taco seasoning": {
+  "food_id": 172243,
+  "description": "Seasoning mix, dry, taco, original"
+ },
+ "green bell pepper raw": {
+  "food_id": 170427,
+  "description": "Peppers, sweet, green, raw"
+ },
+ "potatoes yukon gold raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "eggs chicken raw": {
+  "food_id": 177074,
+  "description": "Egg, whole, raw"
+ },
+ "parsley fresh raw": {
+  "food_id": 179718,
+  "description": "Parsley, raw"
+ },
+ "marinara sauce": {
+  "food_id": 171192,
+  "description": "Sauce, pasta, spaghetti/marinara, ready-to-serve"
+ },
+ "pinto beans canned drained": {
+  "food_id": 173797,
+  "description": "Beans, pinto, mature seeds, canned, drained solids, rinsed in tap water"
+ },
+ "green beans fresh": {
+  "food_id": 179774,
+  "description": "Green beans, fresh, cooked, no added fat"
+ },
+ "lemon": {
+  "food_id": 179090,
+  "description": "Lemon, raw"
+ },
+ "dried italian seasoning": {
+  "food_id": 172239,
+  "description": "Spearmint, dried"
+ },
+ "apple granny smith raw": {
+  "food_id": 168203,
+  "description": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)"
+ },
+ "ground beef mixed raw": {
+  "food_id": 175776,
+  "description": "Beef, ground"
+ },
+ "tortellini cheese stuffed cooked": {
+  "food_id": 178714,
+  "description": "Tortellini, cheese-filled, no sauce"
+ },
+ "marinara sauce canned": {
+  "food_id": 170054,
+  "description": "Tomato products, canned, sauce"
+ },
+ "mozzarella cheese shredded": {
+  "food_id": 170900,
+  "description": "Cheese, mozzarella, low moisture, part-skim, shredded"
+ },
+ "parmesan cheese shredded": {
+  "food_id": 173431,
+  "description": "Cheese, parmesan, shredded"
+ },
+ "pasta shells dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "cheddar cheese shredded": {
+  "food_id": 175631,
+  "description": "Cheese, Cheddar"
+ },
+ "spices mixed": {
+  "food_id": 170934,
+  "description": "Spices, saffron"
+ },
+ "flour wheat all-purpose": {
+  "food_id": 168894,
+  "description": "Wheat flour, white, all-purpose, enriched, bleached"
+ },
+ "cotija cheese": {
+  "food_id": 170898,
+  "description": "Cheese, mexican, queso cotija"
+ },
+ "cheese mozzarella fresh": {
+  "food_id": 170845,
+  "description": "Cheese, mozzarella, whole milk"
+ },
+ "basil": {
+  "food_id": 172232,
+  "description": "Basil, fresh"
+ },
+ "croissant": {
+  "food_id": 177600,
+  "description": "Croissant"
+ },
+ "cream heavy": {
+  "food_id": 175519,
+  "description": "Cream, heavy"
+ },
+ "dried herbs": {
+  "food_id": 172239,
+  "description": "Spearmint, dried"
+ },
+ "chorizo meat raw": {
+  "food_id": 173859,
+  "description": "Sausage, pork, chorizo, link or ground, raw"
+ },
+ "lettuce butter": {
+  "food_id": 168429,
+  "description": "Lettuce, butterhead (includes boston and bibb types), raw"
+ },
+ "pork loin chops raw": {
+  "food_id": 168263,
+  "description": "Pork, fresh, loin, center loin (chops), boneless, separable lean only, raw"
+ },
+ "asparagus": {
+  "food_id": 168389,
+  "description": "Asparagus, raw"
+ },
+ "sausage raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "ground beef, raw": {
+  "food_id": 175775,
+  "description": "Beef, ground, raw"
+ },
+ "zucchini, raw": {
+  "food_id": 169291,
+  "description": "Squash, summer, zucchini, includes skin, raw"
+ },
+ "cumin seed, ground": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "cilantro, raw": {
+  "food_id": 169997,
+  "description": "Coriander (cilantro) leaves, raw"
+ },
+ "lamb ground": {
+  "food_id": 174370,
+  "description": "Lamb, ground, raw"
+ },
+ "ginger root": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "cauliflower raw": {
+  "food_id": 169986,
+  "description": "Cauliflower, raw"
+ },
+ "green beans": {
+  "food_id": 180725,
+  "description": "Green beans, cooked, as ingredient"
+ },
+ "lamb shoulder raw": {
+  "food_id": 174330,
+  "description": "Lamb, shoulder, arm, separable lean only, trimmed to 1/4\" fat, choice, raw"
+ },
+ "coriander seeds": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "spinach": {
+  "food_id": 168462,
+  "description": "Spinach, raw"
+ },
+ "romaine lettuce raw": {
+  "food_id": 179512,
+  "description": "Romaine lettuce, raw"
+ },
+ "hot sauce": {
+  "food_id": 174527,
+  "description": "Sauce, ready-to-serve, pepper or hot"
+ },
+ "spice blend": {
+  "food_id": 170934,
+  "description": "Spices, saffron"
+ },
+ "oats rolled": {
+  "food_id": 178411,
+  "description": "Oats, raw"
+ },
+ "almond milk": {
+  "food_id": 175331,
+  "description": "Almond milk, unsweetened"
+ },
+ "ginger ground": {
+  "food_id": 170926,
+  "description": "Spices, ginger, ground"
+ },
+ "almonds slivered": {
+  "food_id": 170568,
+  "description": "Nuts, almonds, blanched"
+ },
+ "blueberries fresh": {
+  "food_id": 171711,
+  "description": "Blueberries, raw"
+ },
+ "coriander seeds ground": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "quinoa cooked": {
+  "food_id": 168917,
+  "description": "Quinoa, cooked"
+ },
+ "soba noodles dry": {
+  "food_id": 168906,
+  "description": "Noodles, japanese, soba, dry"
+ },
+ "rice noodles dry": {
+  "food_id": 174258,
+  "description": "Noodles, chinese, cellophane or long rice (mung beans), dehydrated"
+ },
+ "peanut butter": {
+  "food_id": 174265,
+  "description": "Peanut butter, chunk style, with salt"
+ },
+ "green onion chopped": {
+  "food_id": 170005,
+  "description": "Onions, spring or scallions (includes tops and bulb), raw"
+ },
+ "lentils green dry": {
+  "food_id": 177347,
+  "description": "Lentils, from dried, no added fat"
+ },
+ "snap peas": {
+  "food_id": 170010,
+  "description": "Peas, edible-podded, raw"
+ },
+ "edamame shelled": {
+  "food_id": 177358,
+  "description": "Edamame, cooked"
+ },
+ "corn yellow frozen": {
+  "food_id": 168399,
+  "description": "Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt"
+ },
+ "rice basmati raw": {
+  "food_id": 168877,
+  "description": "Rice, white, long-grain, regular, raw, enriched"
+ },
+ "pasta fusilli dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "sweet corn kernels": {
+  "food_id": 168400,
+  "description": "Corn, sweet, yellow, frozen, kernels on cob, unprepared"
+ },
+ "corn kernels": {
+  "food_id": 169214,
+  "description": "Corn, sweet, yellow, canned, whole kernel, drained solids"
+ },
+ "cilantro leaves": {
+  "food_id": 169997,
+  "description": "Coriander (cilantro) leaves, raw"
+ },
+ "lentils puy dry": {
+  "food_id": 172420,
+  "description": "Lentils, raw"
+ },
+ "broccoli florets": {
+  "food_id": 169330,
+  "description": "Broccoli, flower clusters, raw"
+ },
+ "smoked paprika": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "cashew nuts raw": {
+  "food_id": 170163,
+  "description": "Nuts, cashew butter, plain, without salt added"
+ },
+ "pasta wheat cooked": {
+  "food_id": 168910,
+  "description": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)"
+ },
+ "ginger root fresh": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "onion red, raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "brussels sprouts, raw": {
+  "food_id": 170383,
+  "description": "Brussels sprouts, raw"
+ },
+ "spinach fresh": {
+  "food_id": 179537,
+  "description": "Spinach, fresh, cooked, no added fat"
+ },
+ "corn yellow kernels": {
+  "food_id": 169214,
+  "description": "Corn, sweet, yellow, canned, whole kernel, drained solids"
+ },
+ "curry paste red": {
+  "food_id": 180100,
+  "description": "Curry sauce"
+ },
+ "tomatoes cherry": {
+  "food_id": 179641,
+  "description": "Tomatoes, raw"
+ },
+ "cajun seasoning": {
+  "food_id": 171331,
+  "description": "Spices, poultry seasoning"
+ },
+ "onion, red, raw": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "paprika, smoked": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "onion powder": {
+  "food_id": 171327,
+  "description": "Spices, onion powder"
+ },
+ "corn kernels frozen": {
+  "food_id": 168400,
+  "description": "Corn, sweet, yellow, frozen, kernels on cob, unprepared"
+ },
+ "peanuts roasted": {
+  "food_id": 177438,
+  "description": "Peanuts, roasted, unsalted"
+ },
+ "sriracha sauce": {
+  "food_id": 171186,
+  "description": "Sauce, hot chile, sriracha"
+ },
+ "red pepper roasted canned": {
+  "food_id": 168549,
+  "description": "Peppers, sweet, red, frozen, chopped, boiled, drained, with salt"
+ },
+ "mozzarella cheese": {
+  "food_id": 170845,
+  "description": "Cheese, mozzarella, whole milk"
+ },
+ "potatoes baby raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "red peppers roasted canned": {
+  "food_id": 168546,
+  "description": "Peppers, sweet, red, canned, solids and liquids"
+ },
+ "chives fresh": {
+  "food_id": 169994,
+  "description": "Chives, raw"
+ },
+ "roasted red peppers canned drained": {
+  "food_id": 168548,
+  "description": "Peppers, sweet, red, frozen, chopped, boiled, drained, without salt"
+ },
+ "red bell pepper": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "yellow onion": {
+  "food_id": 170000,
+  "description": "Onions, raw"
+ },
+ "rice white basmati raw": {
+  "food_id": 168877,
+  "description": "Rice, white, long-grain, regular, raw, enriched"
+ },
+ "gnocchi cooked": {
+  "food_id": 178644,
+  "description": "Gnocchi, potato"
+ },
+ "pasta fettuccine dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "tomatoes sun dried": {
+  "food_id": 168567,
+  "description": "Tomatoes, sun-dried"
+ },
+ "herbs oregano dried": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "pepper black ground": {
+  "food_id": 170931,
+  "description": "Spices, pepper, black"
+ },
+ "mushroom cremini raw": {
+  "food_id": 179715,
+  "description": "Mushrooms, raw"
+ },
+ "mushrooms raw": {
+  "food_id": 179715,
+  "description": "Mushrooms, raw"
+ },
+ "pasta tortellini refrigerated": {
+  "food_id": 172094,
+  "description": "Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+ },
+ "mushrooms brown raw": {
+  "food_id": 168434,
+  "description": "Mushrooms, brown, italian, or crimini, raw"
+ },
+ "pasta tortellini cheese": {
+  "food_id": 172094,
+  "description": "Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+ },
+ "sunflower seeds": {
+  "food_id": 170562,
+  "description": "Seeds, sunflower seed kernels, dried"
+ },
+ "pasta pasta_orzo_dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "garlic_clove": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "spinach_raw": {
+  "food_id": 168462,
+  "description": "Spinach, raw"
+ },
+ "feta_cheese": {
+  "food_id": 173420,
+  "description": "Cheese, feta"
+ },
+ "lemon_juice": {
+  "food_id": 167747,
+  "description": "Lemon juice, raw"
+ },
+ "lemon_zest": {
+  "food_id": 167749,
+  "description": "Lemon peel, raw"
+ },
+ "oregano_dried": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "peach raw": {
+  "food_id": 169928,
+  "description": "Peaches, yellow, raw"
+ },
+ "dried oregano": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "lentils green cooked": {
+  "food_id": 177348,
+  "description": "Lentils, from canned"
+ },
+ "beans white cannellini canned drained": {
+  "food_id": 177279,
+  "description": "White beans, from canned, no added fat"
+ },
+ "pita bread": {
+  "food_id": 177538,
+  "description": "Bread, pita"
+ },
+ "greek yogurt plain": {
+  "food_id": 171304,
+  "description": "Yogurt, Greek, plain, whole milk"
+ },
+ "turkey sausage raw": {
+  "food_id": 174600,
+  "description": "Sausage, turkey, breakfast links, mild, raw"
+ },
+ "cooking oil": {
+  "food_id": 171433,
+  "description": "Oil, cooking and salad, ENOVA, 80% diglycerides"
+ },
+ "prosciutto": {
+  "food_id": 175801,
+  "description": "Ham, prosciutto"
+ },
+ "cheese swiss": {
+  "food_id": 171251,
+  "description": "Cheese, swiss"
+ },
+ "yogurt greek plain nonfat": {
+  "food_id": 170894,
+  "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)"
+ },
+ "milk cow 2 percent": {
+  "food_id": 171267,
+  "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+ },
+ "eggs large": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh"
+ },
+ "ginger fresh minced": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "beans_cannellini_canned_drained": {
+  "food_id": 177279,
+  "description": "White beans, from canned, no added fat"
+ },
+ "turkey breast ground": {
+  "food_id": 171505,
+  "description": "Turkey, Ground, raw"
+ },
+ "brown rice long-grain raw": {
+  "food_id": 169703,
+  "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "mixed greens raw": {
+  "food_id": 179714,
+  "description": "Mixed salad greens, raw"
+ },
+ "sausage, italian, raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "pasta, penne, dry": {
+  "food_id": 169736,
+  "description": "Pasta, dry, enriched"
+ },
+ "beans, cannellini, canned drained": {
+  "food_id": 177279,
+  "description": "White beans, from canned, no added fat"
+ },
+ "parmesan cheese, grated": {
+  "food_id": 175650,
+  "description": "Cheese, Parmesan, dry grated"
+ },
+ "ground turkey": {
+  "food_id": 172850,
+  "description": "Turkey, ground, 93% lean, 7% fat, raw"
+ },
+ "snow peas": {
+  "food_id": 179728,
+  "description": "Snowpeas, raw"
+ },
+ "sriracha": {
+  "food_id": 171186,
+  "description": "Sauce, hot chile, sriracha"
+ },
+ "ground turkey breast": {
+  "food_id": 172847,
+  "description": "Turkey, ground, fat free, raw"
+ },
+ "ground turkey 93% lean": {
+  "food_id": 172850,
+  "description": "Turkey, ground, 93% lean, 7% fat, raw"
+ },
+ "spinach cooked": {
+  "food_id": 180713,
+  "description": "Spinach, cooked, as ingredient"
+ },
+ "green beans canned drained": {
+  "food_id": 169143,
+  "description": "Beans, snap, green, canned, regular pack, drained solids"
+ },
+ "turkey meat deli": {
+  "food_id": 176137,
+  "description": "Turkey, prepackaged or deli, luncheon meat"
+ },
+ "cucumber": {
+  "food_id": 179706,
+  "description": "Cucumber, raw"
+ },
+ "egg whole boiled": {
+  "food_id": 173424,
+  "description": "Egg, whole, cooked, hard-boiled"
+ },
+ "turmeric ground": {
+  "food_id": 172231,
+  "description": "Spices, turmeric, ground"
+ },
+ "bell pepper, raw": {
+  "food_id": 170108,
+  "description": "Peppers, sweet, red, raw"
+ },
+ "paprika, ground": {
+  "food_id": 171329,
+  "description": "Spices, paprika"
+ },
+ "rosemary, fresh": {
+  "food_id": 173473,
+  "description": "Rosemary, fresh"
+ },
+ "mixed lettuce": {
+  "food_id": 179714,
+  "description": "Mixed salad greens, raw"
+ },
+ "egg, raw": {
+  "food_id": 177074,
+  "description": "Egg, whole, raw"
+ },
+ "collard greens raw": {
+  "food_id": 170406,
+  "description": "Collards, raw"
+ },
+ "thyme fresh": {
+  "food_id": 173470,
+  "description": "Thyme, fresh"
+ },
+ "almonds": {
+  "food_id": 177411,
+  "description": "Almonds, unsalted"
+ },
+ "ginger, raw": {
+  "food_id": 169231,
+  "description": "Ginger root, raw"
+ },
+ "yellow bell pepper": {
+  "food_id": 169383,
+  "description": "Peppers, sweet, yellow, raw"
+ },
+ "coconut aminos": {
+  "food_id": 171575,
+  "description": "Sauce, peanut, made from coconut, water, sugar, peanuts"
+ },
+ "carrots": {
+  "food_id": 170393,
+  "description": "Carrots, raw"
+ },
+ "pork chops raw": {
+  "food_id": 168286,
+  "description": "Pork, fresh, loin, center loin (chops), boneless, separable lean and fat, raw"
+ },
+ "beef steak raw": {
+  "food_id": 168609,
+  "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, raw"
+ },
+ "lamb shoulder steak raw": {
+  "food_id": 172500,
+  "description": "Lamb, shoulder, arm, separable lean and fat, trimmed to 1/4\" fat, choice, raw"
+ },
+ "eggplant raw": {
+  "food_id": 169228,
+  "description": "Eggplant, raw"
+ },
+ "parsnip raw": {
+  "food_id": 170417,
+  "description": "Parsnips, raw"
+ },
+ "pecans raw": {
+  "food_id": 170182,
+  "description": "Nuts, pecans"
+ },
+ "avocado oil": {
+  "food_id": 173573,
+  "description": "Oil, avocado"
+ },
+ "sausage turkey raw": {
+  "food_id": 174600,
+  "description": "Sausage, turkey, breakfast links, mild, raw"
+ },
+ "goat cheese": {
+  "food_id": 173435,
+  "description": "Cheese, goat, soft type"
+ },
+ "thyme": {
+  "food_id": 170938,
+  "description": "Spices, thyme, dried"
+ },
+ "almond milk unsweetened": {
+  "food_id": 175331,
+  "description": "Almond milk, unsweetened"
+ },
+ "yogurt greek low fat": {
+  "food_id": 175345,
+  "description": "Yogurt, Greek, low fat milk, plain"
+ },
+ "cumin seed powder": {
+  "food_id": 170923,
+  "description": "Spices, cumin seed"
+ },
+ "coriander seed powder": {
+  "food_id": 170922,
+  "description": "Spices, coriander seed"
+ },
+ "black beans, canned drained": {
+  "food_id": 177285,
+  "description": "Black beans, from canned, no added fat"
+ },
+ "herbs dill fresh": {
+  "food_id": 172233,
+  "description": "Dill weed, fresh"
+ },
+ "oats steel-cut": {
+  "food_id": 178411,
+  "description": "Oats, raw"
+ },
+ "shallot": {
+  "food_id": 170499,
+  "description": "Shallots, raw"
+ },
+ "ground beef 90% lean raw": {
+  "food_id": 174030,
+  "description": "Beef, ground, 90% lean meat / 10% fat, raw"
+ },
+ "vegetable broth low sodium": {
+  "food_id": 171583,
+  "description": "Soup, vegetable broth, ready to serve"
+ },
+ "turkey tenderloin raw": {
+  "food_id": 171490,
+  "description": "Turkey, whole, light meat, raw"
+ },
+ "brussels sprouts raw": {
+  "food_id": 170383,
+  "description": "Brussels sprouts, raw"
+ },
+ "tomatoes canned drained": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "rice brown long grain": {
+  "food_id": 169703,
+  "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "rice brown long-grain raw": {
+  "food_id": 169703,
+  "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "lentils, dry": {
+  "food_id": 172420,
+  "description": "Lentils, raw"
+ },
+ "carrots, raw": {
+  "food_id": 170393,
+  "description": "Carrots, raw"
+ },
+ "parsley, fresh": {
+  "food_id": 170416,
+  "description": "Parsley, fresh"
+ },
+ "beef sirloin tip raw": {
+  "food_id": 174770,
+  "description": "Beef, bottom sirloin, tri-tip roast, separable lean only, trimmed to 0\" fat, all grades, raw"
+ },
+ "rice brown cooked": {
+  "food_id": 178336,
+  "description": "Rice, brown, cooked, no added fat"
+ },
+ "snow peas raw": {
+  "food_id": 170010,
+  "description": "Peas, edible-podded, raw"
+ },
+ "peaches raw": {
+  "food_id": 169928,
+  "description": "Peaches, yellow, raw"
+ },
+ "kale, raw": {
+  "food_id": 168421,
+  "description": "Kale, raw"
+ },
+ "garlic cloves, raw": {
+  "food_id": 169230,
+  "description": "Garlic, raw"
+ },
+ "kale": {
+  "food_id": 168421,
+  "description": "Kale, raw"
+ },
+ "peas snap raw": {
+  "food_id": 170010,
+  "description": "Peas, edible-podded, raw"
+ },
+ "black eyed peas canned drained": {
+  "food_id": 175204,
+  "description": "Beans, white, mature seeds, canned"
+ },
+ "dijon mustard": {
+  "food_id": 172234,
+  "description": "Mustard, prepared, yellow"
+ },
+ "canola oil": {
+  "food_id": 172336,
+  "description": "Oil, canola"
+ },
+ "pumpkin seeds raw": {
+  "food_id": 175151,
+  "description": "Fish, sunfish, pumpkin seed, raw"
+ },
+ "hummus": {
+  "food_id": 174289,
+  "description": "Hummus, commercial"
+ },
+ "dill fresh": {
+  "food_id": 172233,
+  "description": "Dill weed, fresh"
+ },
+ "tomato diced canned drained": {
+  "food_id": 179644,
+  "description": "Tomatoes, canned, cooked"
+ },
+ "turmeric": {
+  "food_id": 172231,
+  "description": "Spices, turmeric, ground"
+ },
+ "brown rice uncooked": {
+  "food_id": 169703,
+  "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "brown rice raw": {
+  "food_id": 169703,
+  "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)"
+ },
+ "turkey breast smoked": {
+  "food_id": 174612,
+  "description": "Turkey, breast, smoked, lemon pepper flavor, 97% fat-free"
+ },
+ "black-eyed peas dried": {
+  "food_id": 177271,
+  "description": "Beans, from dried, NS as to type, no added fat"
+ },
+ "tomatoes canned diced": {
+  "food_id": 170501,
+  "description": "Tomatoes, crushed, canned"
+ },
+ "yogurt greek plain low fat": {
+  "food_id": 170903,
+  "description": "Yogurt, Greek, plain, lowfat"
+ },
+ "basil raw": {
+  "food_id": 179702,
+  "description": "Basil, raw"
+ },
+ "white fish fillet raw": {
+  "food_id": 171955,
+  "description": "Fish, cod, Atlantic, raw"
+ },
+ "yogurt plain low-fat": {
+  "food_id": 175345,
+  "description": "Yogurt, Greek, low fat milk, plain"
+ },
+ "bell pepper": {
+  "food_id": 170427,
+  "description": "Peppers, sweet, green, raw"
+ },
+ "potato baby raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "parsnips raw": {
+  "food_id": 170417,
+  "description": "Parsnips, raw"
+ },
+ "catfish fillet raw": {
+  "food_id": 175165,
+  "description": "Fish, catfish, channel, farmed, raw"
+ },
+ "bread crumbs whole grain": {
+  "food_id": 174928,
+  "description": "Bread, crumbs, dry, grated, plain"
+ },
+ "milk whole fat free": {
+  "food_id": 175309,
+  "description": "Milk, low fat (1%)"
+ },
+ "lentils dried": {
+  "food_id": 177347,
+  "description": "Lentils, from dried, no added fat"
+ },
+ "snap peas raw": {
+  "food_id": 170010,
+  "description": "Peas, edible-podded, raw"
+ },
+ "milk low-fat": {
+  "food_id": 175309,
+  "description": "Milk, low fat (1%)"
+ },
+ "mixed salad greens": {
+  "food_id": 179714,
+  "description": "Mixed salad greens, raw"
+ },
+ "rosemary herb": {
+  "food_id": 171333,
+  "description": "Spices, rosemary, dried"
+ },
+ "lentils brown canned drained": {
+  "food_id": 175254,
+  "description": "Lentils, mature seeds, cooked, boiled, with salt"
+ },
+ "tomato red raw": {
+  "food_id": 170457,
+  "description": "Tomatoes, red, ripe, raw, year round average"
+ },
+ "corn canned drained": {
+  "food_id": 169214,
+  "description": "Corn, sweet, yellow, canned, whole kernel, drained solids"
+ },
+ "oatmeal dry": {
+  "food_id": 172972,
+  "description": "Cereals, QUAKER, QUAKER MultiGrain Oatmeal, dry"
+ },
+ "beef ribeye raw": {
+  "food_id": 173057,
+  "description": "Beef, ribeye cap steak, boneless, separable lean only, trimmed to 0\" fat, all grades, raw"
+ },
+ "cheese gruyere": {
+  "food_id": 171242,
+  "description": "Cheese, gruyere"
+ },
+ "sausage pork": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "ground beef 80% lean raw": {
+  "food_id": 174036,
+  "description": "Beef, ground, 80% lean meat / 20% fat, raw"
+ },
+ "whole egg": {
+  "food_id": 171287,
+  "description": "Egg, whole, raw, fresh"
+ },
+ "blue cheese": {
+  "food_id": 172175,
+  "description": "Cheese, blue"
+ },
+ "beef chuck steak raw": {
+  "food_id": 171231,
+  "description": "Beef, chuck eye steak, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw"
+ },
+ "bread crumbs panko": {
+  "food_id": 174928,
+  "description": "Bread, crumbs, dry, grated, plain"
+ },
+ "chicken wings raw": {
+  "food_id": 172390,
+  "description": "Chicken, broilers or fryers, wing, meat and skin, raw"
+ },
+ "herb oregano dried": {
+  "food_id": 171328,
+  "description": "Spices, oregano, dried"
+ },
+ "turkey deli meat": {
+  "food_id": 176137,
+  "description": "Turkey, prepackaged or deli, luncheon meat"
+ },
+ "pork ground raw": {
+  "food_id": 167902,
+  "description": "Pork, fresh, ground, raw"
+ },
+ "pesto sauce": {
+  "food_id": 171581,
+  "description": "Sauce, pesto, BUITONI, pesto with basil, ready-to-serve, refrigerated"
+ },
+ "rice white jasmine cooked": {
+  "food_id": 168930,
+  "description": "Rice, white, medium-grain, cooked, unenriched"
+ },
+ "cheese provolone": {
+  "food_id": 170850,
+  "description": "Cheese, provolone"
+ },
+ "pasta egg": {
+  "food_id": 168901,
+  "description": "Pasta, homemade, made with egg, cooked"
+ },
+ "potatoes gold raw": {
+  "food_id": 170028,
+  "description": "Potatoes, white, flesh and skin, raw"
+ },
+ "scallion raw": {
+  "food_id": 170005,
+  "description": "Onions, spring or scallions (includes tops and bulb), raw"
+ },
+ "italian sausage raw": {
+  "food_id": 171631,
+  "description": "Sausage, Italian, pork, mild, raw"
+ },
+ "tortellini refrigerated": {
+  "food_id": 172094,
+  "description": "Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased"
+ },
+ "coriander": {
+  "food_id": 169997,
+  "description": "Coriander (cilantro) leaves, raw"
+ },
+ "bread crumbs dry": {
+  "food_id": 174928,
+  "description": "Bread, crumbs, dry, grated, plain"
+ },
+ "ginger powder": {
+  "food_id": 170926,
+  "description": "Spices, ginger, ground"
+ },
+ "herbs spice mix": {
+  "food_id": 174156,
+  "description": "Beverages, tea, herb, brewed, chamomile"
+ },
+ "cheese jack monterey": {
+  "food_id": 170900,
+  "description": "Cheese, mozzarella, low moisture, part-skim, shredded"
+ }
+}
