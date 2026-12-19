@@ -66,6 +66,18 @@ def main():
              "diary_days": year["people"] * year["days"], "styles": len(year["styles"]),
              "nutriterm_check_max_diff_pct": year.get("nutriterm_check_max_kcal_diff_pct")}]
     (OUT / "run_info.json").write_text(json.dumps({"rows": info, "meta": meta(["runs/year/summary.json", "data/recipes.json"])}))
+    variants = []
+    for run, label in [("year", "16:8 as simulated"), ("year-banana-half", "+ banana, eats half of it back at meals"),
+                       ("year-banana", "+ banana on top of everything")]:
+        p = RUNS / run / "summary.json"
+        if not p.exists():
+            continue
+        s = json.loads(p.read_text())["styles"]["if_16_8"]
+        variants.append({"variant": label, "weight_change_kg": s["weight_change_kg_mean"], "kcal_per_day": s["daily_mean"]["calories"],
+                         "fiber_g": s["daily_mean"]["fiber"], "cov_fiber": s["rda_coverage_pct"]["fiber"],
+                         "cov_potassium": s["rda_coverage_pct"]["potassium"], "cov_magnesium": s["rda_coverage_pct"]["magnesium"],
+                         "days_fiber_met_pct": s["share_of_days"]["fiber_met"]})
+    (OUT / "banana.json").write_text(json.dumps({"rows": variants, "meta": meta(["runs/year/summary.json", "runs/year-banana-half/summary.json", "runs/year-banana/summary.json"])}))
     print("wrote", [p.name for p in OUT.iterdir()])
 
 

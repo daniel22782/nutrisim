@@ -36,10 +36,13 @@ def main():
     recipes = [r for r in json.loads((ROOT / "data" / "recipes.json").read_text()) if not (OUT / f"{r['id']}.jpg").exists()]
     if a.limit:
         recipes = recipes[:a.limit]
+    # Text encoders (T5 is ~9.5 GB) run on the CPU so the GPU only holds the transformer and VAE.
+    enc = FluxPipeline.from_pretrained(GEN, transformer=None, vae=None, torch_dtype=torch.bfloat16)
     tr = FluxTransformer2DModel.from_single_file(str(GEN / "flux1-schnell-Q5_K_S.gguf"),
         quantization_config=GGUFQuantizationConfig(compute_dtype=torch.bfloat16),
         config=str(GEN), subfolder="transformer", torch_dtype=torch.bfloat16)
-    pipe = FluxPipeline.from_pretrained(GEN, transformer=tr, torch_dtype=torch.bfloat16)
+    pipe = FluxPipeline.from_pretrained(GEN, transformer=tr, text_encoder=None, text_encoder_2=None,
+                                        tokenizer=None, tokenizer_2=None, torch_dtype=torch.bfloat16)
     pipe.enable_model_cpu_offload()
     prompts = {}
     pf = OUT / "prompts.json"
@@ -49,7 +52,9 @@ def main():
         t0 = time.time()
         p = prompt(r)
         g = torch.Generator("cpu").manual_seed(zlib.crc32(r["id"].encode()) % 2**31)
-        im = pipe(p, width=a.size, height=a.size, num_inference_steps=4, guidance_scale=0.0,
+        with torch.no_grad():
+            pe, pooled, _ = enc.encode_prompt(prompt=p, prompt_2=p, device="cpu", max_sequence_length=256)
+        im = pipe(prompt_embeds=pe.to("cuda"), pooled_prompt_embeds=pooled.to("cuda"), width=a.size, height=a.size, num_inference_steps=4, guidance_scale=0.0,
                   max_sequence_length=256, generator=g).images[0]
         im.convert("RGB").save(OUT / f"{r['id']}.jpg", quality=88)
         prompts[r["id"]] = p

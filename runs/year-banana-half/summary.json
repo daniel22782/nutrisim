@@ -1,0 +1,69 @@
+{
+ "name": "year-banana-half",
+ "days": 365,
+ "people": 10,
+ "seed": 2027,
+ "recipes": 681,
+ "styles": {
+  "if_16_8": {
+   "label": "16:8 fasting",
+   "people": 10,
+   "satiety_factor": 0.979,
+   "pool_protein_pct": 20.9,
+   "pool_fiber_per_1000kcal": 11.1,
+   "weight_change_kg_mean": 1.63,
+   "weight_change_kg_range": [
+    -4.34,
+    8.92
+   ],
+   "daily_mean": {
+    "calories": 1893.2,
+    "protein": 93.6,
+    "fat": 95.6,
+    "carbs": 173.1,
+    "fiber": 24.1,
+    "sugar": 41.1,
+    "saturated_fat": 28.6,
+    "cholesterol": 363.5,
+    "sodium": 3807.9,
+    "potassium": 3183.0,
+    "calcium": 705.2,
+    "iron": 14.5,
+    "magnesium": 310.9,
+    "zinc": 11.0,
+    "vitamin_a": 829.1,
+    "vitamin_c": 162.5,
+    "vitamin_d": 1.8,
+    "vitamin_b12": 3.1,
+    "folate": 529.8,
+    "omega3": 0.0
+   },
+   "macro_pct": {
+    "protein": 19.8,
+    "carbs": 36.6,
+    "fat": 45.4,
+    "saturated_fat": 13.6
+   },
+   "rda_coverage_pct": {
+    "fiber": 89,
+    "potassium": 116,
+    "calcium": 68,
+    "iron": 128,
+    "magnesium": 92,
+    "zinc": 130,
+    "vitamin_a": 112,
+    "vitamin_c": 209,
+    "vitamin_d": 12,
+    "vitamin_b12": 131,
+    "folate": 132,
+    "protein": 168
+   },
+   "share_of_days": {
+    "sodium_over_2300": 92,
+    "satfat_over_10pct": 84,
+    "fiber_met": 31
+   }
+  }
+ },
+ "runtime_s": 0.2
+}

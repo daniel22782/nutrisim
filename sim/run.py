@@ -13,6 +13,8 @@ NUTS = ["calories", "protein", "fat", "carbs", "fiber", "sugar", "saturated_fat"
         "vitamin_b12", "folate", "omega3"]
 ACTIVITY = [("sedentary", 1.2, 0.30), ("light", 1.375, 0.35), ("moderate", 1.55, 0.25), ("active", 1.725, 0.10)]
 START = date(2027, 1, 1)
+EXTRA = None  # {"food_id", "grams", "name", "per100"}: one fixed item eaten every morning on top of the style
+COMPENSATE = 0.0  # share of the extra item's calories taken back out of the day's meals
 
 
 def rda(p):
@@ -72,6 +74,14 @@ def simulate(p, pool, satiety, days, out, seed, log_diary=True):
         target = tdee * (1 + p["bias"]) * satiety * max(0.75, rnd.gauss(1, 0.08))
         tot = {k: 0.0 for k in NUTS}
         meals = []
+        if EXTRA:
+            f = EXTRA["grams"] / 100.0
+            for k in NUTS:
+                tot[k] += EXTRA["per100"].get(k, 0.0) * f
+            target -= COMPENSATE * EXTRA["per100"]["calories"] * f
+            meals.append(f"extra:{EXTRA['food_id']}x{EXTRA['grams']}g")
+            if cfg:
+                nt(cfg, "log", "--id", EXTRA["food_id"], "--grams", EXTRA["grams"], "--meal", "Breakfast", "--date", day.isoformat())
         for slot, share in split.items():
             opts = pool[slot]
             fresh = [r for r in opts if r["id"] not in recent[-(3 * len(split)):]] or opts
@@ -158,6 +168,9 @@ def main():
     ap.add_argument("--seed", type=int, default=2027)
     ap.add_argument("--no-diary", action="store_true", help="skip Nutriterm logging (fast, for long runs)")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--extra", help="FOOD_ID:GRAMS eaten every morning on top of the style, e.g. 173944:118 (banana)")
+    ap.add_argument("--compensate", type=float, default=0.0, help="0..1 share of the extra calories eaten less at meals")
+    ap.add_argument("--styles", help="comma-separated styles to run (people are still drawn as in the full run)")
     ap.add_argument("--no-satiety", action="store_true", help="control run: no appetite effect from protein/fibre")
     a = ap.parse_args()
     recipes = load_json(DATA / "recipes.json", [])
@@ -176,6 +189,16 @@ def main():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     people = make_people(a.per_style, a.seed)
+    if a.styles:
+        people = [p for p in people if p["style"] in a.styles.split(",")]
+    global EXTRA, COMPENSATE
+    if a.extra:
+        from .recipes import food_detail
+        fid, grams = a.extra.split(":")
+        foods = load_json(DATA / "foods.json", {})
+        fd = food_detail(int(fid), foods)
+        EXTRA = {"food_id": int(fid), "grams": float(grams), "name": fd["description"], "per100": fd["per100"]}
+        COMPENSATE = a.compensate
     t0 = time.time()
     with ThreadPoolExecutor(a.workers) as ex:
         res = list(ex.map(lambda p: simulate(p, pools[p["style"]], satiety[p["style"]][0], a.days, out, a.seed,
