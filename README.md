@@ -1,5 +1,7 @@
 # PhoenixGrade eating simulation
 
+![PhoenixGrade eating simulation: AI-generated photos of six simulated home-cooked meals](docs/banner.png)
+
 100 simulated home cooks eat 10 different eating styles for a year. Every meal is an AI-written recipe of the "PhoenixGrade" kind, meaning good, normal home cooking rather than chef food. Every ingredient is priced out in USDA nutrition data through [Nutriterm](https://github.com/Nutriterm/nutriterm), and each person keeps a real Nutriterm diary.
 
 Everything runs locally on one consumer GPU (RTX 4070 Ti, 12 GB): the recipe writer, the ingredient matching, the simulation and the food photos.
@@ -62,7 +64,7 @@ python3 -m sim.run --name year-control --per-style 10 --days 365 --no-diary --no
 python3 -m sim.export_dashboard
 ```
 
-The recipe pool, ingredient matches and run results are in `data/` and `runs/`, so you can explore without a GPU.
+The recipe pool, ingredient matches and run results are in `data/` and `runs/`, so you can explore without a GPU. To browse the recipes with their photos, run `python3 -m http.server 8777` in the repo and open http://127.0.0.1:8777/viewer/.
 
 ## Limits
 
@@ -76,4 +78,5 @@ The recipe pool, ingredient matches and run results are in `data/` and `runs/`, 
 
 - [Nutriterm](https://github.com/Nutriterm/nutriterm) (Apache-2.0) for search, nutrient data and diaries, with USDA FoodData Central (SR Legacy, FNDDS).
 - gemma4:12b via Ollama for recipes and ingredient picks. FLUX.1-schnell for photos.
+- Colours from [Sakura Mochi](https://github.com/OldJobobo/omarchy-sakura-mochi-theme) by OldJobobo (MIT), used for the banner and the recipe viewer.
 - Built by Daniel with Claude, on a home Linux box.
